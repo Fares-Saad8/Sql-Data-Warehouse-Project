@@ -30,7 +30,7 @@ begin
 		 print'**************************************';
 	 
 		 print'------------------------------';
-		 print'loding CRM Tables';
+		 print'loading CRM Tables';
 		 print'------------------------------';
 --TABLE bronze.crm_cust_info
 		 set @start_time=Getdate();
@@ -79,7 +79,7 @@ begin
 	  PRINT'____________________________________'
 
 		 print'------------------------------';
-		 print'loding ERP Tables';
+		 print'loading ERP Tables';
 		 print'------------------------------';
 --TABLE bronze.erp_CUST_AZ12
           SET @start_time=GETDATE();
