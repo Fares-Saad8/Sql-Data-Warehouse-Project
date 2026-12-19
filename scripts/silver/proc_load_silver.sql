@@ -23,14 +23,14 @@ begin
 		  begin try
 		   set @BATCH_start_time=GETDATE();
 		 print'**************************************';
-		 print' loding silver layer ';
+		 print' loading silver layer ';
 		 print'**************************************';
 	 
 		 print'------------------------------';
-		 print'loding CRM Tables';
+		 print'loading CRM Tables';
 		 print'------------------------------';
 		 set @start_time=Getdate();
-		 print'>> trancating table:silver.crm_cust_info'
+		 print'>> Trancating table:silver.crm_cust_info'
 		truncate table silver.crm_cust_info;
 		print'>> inserting data into table: silver.crm_cust_info'
         INSERT INTO silver.crm_cust_info(
@@ -149,11 +149,11 @@ begin
 	  PRINT'____________________________________'
 
 		 print'------------------------------';
-		 print'loding ERP Tables';
+		 print'loading ERP Tables';
 		 print'------------------------------';
 
         SET @start_time=GETDATE();
-		 print'>> trancating table:silver.erp_CUST_AZ12'
+		 print'>> Trancating table:silver.erp_CUST_AZ12'
 		truncate table silver.erp_CUST_AZ12;
 		print'>> inserting data into table:silver.erp_CUST_AZ12'
         INSERT INTO silver.erp_CUST_AZ12 (
