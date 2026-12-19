@@ -17,7 +17,7 @@ Usage:
 -- Create Dimension: gold.dim_customers
 -- ***************************************************************
 IF OBJECT_ID ('gold.dim_customers','U') IS NOT NULL
-DROP gold.dim_customers;
+DROP view gold.dim_customers;
 GO
 create view gold.dim_customers as
 select 
@@ -43,7 +43,7 @@ on ci.cst_key = la.CID
 -- Create Dimension: gold.dim_products
 --""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 IF OBJECT_ID('gold.dim_products','U') IS NOT NULL
-DROP gold.dim_products;
+DROP view gold.dim_products;
 GO
 create view gold.dim_products as
 select
